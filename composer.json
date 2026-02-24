@@ -1,0 +1,13 @@
+{
+    "name": "abel2/expense-tracker",
+    "authors": [
+        {
+            "name": "Abel Silva",
+            "email": "abel2901@gmail.com"
+        }
+    ],
+    "require": {
+        "slim/slim": "4.13",
+        "slim/psr7": "1.7"
+    }
+}
